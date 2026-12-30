@@ -155,7 +155,7 @@ Item {
   function open(payloadJson) {
     var payload = {}
     try { payload = JSON.parse(payloadJson || "{}") || {} } catch (e) { payload = {} }
-    if (payload.mode === "select" || payload.mode === "input") {
+    if (payload.mode === "select" || payload.mode === "input" || payload.mode === "keybindings") {
       root.openNative(payloadJson)
       return
     }
